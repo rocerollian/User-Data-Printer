@@ -1,0 +1,21 @@
+# Project: User Data Printer
+# Description: A program that collects and displays student information.
+
+# Step 1: Collecting User Data
+name = input("Enter your Name: ")
+section = input("Enter your Section: ")
+subject = input("Enter your Favorite Subject: ")
+motto = input("Enter your Personal Motto: ")
+
+# Step 2: Displaying Formatted Output
+# We use a simple string for the border to avoid red-line errors
+border = "****************************************"
+
+print("\n" + border)
+print("          USER INFORMATION CARD          ")
+print(border)
+print(f" NAME    : {name}")
+print(f" SECTION : {section}")
+print(f" SUBJECT : {subject}")
+print(f" MOTTO   : {motto}")
+print(border)
